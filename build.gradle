@@ -81,6 +81,7 @@ application {
 //    connected for the interactive REPL.
 tasks.named('run', JavaExec) {
     dependsOn 'classes'
+    mainClass = 'Wrapper'
     workingDir = projectDir
     standardInput = System.in
 }
